@@ -7,6 +7,22 @@ import style from "./SecondSection.module.css";
 export const projects: ProjectData[] = [
   {
     image:
+      "https://res.cloudinary.com/dlpty7kky/image/upload/v1794417313/interlog-dashboard_gz6w8q.png",
+    placeholder:
+      "https://res.cloudinary.com/dlpty7kky/image/upload/w_100,e_blur:500,q_1/v1794417313/interlog-dashboard_gz6w8q.png",
+    desc: "An end-to-end digital SIWES management platform that replaces Nigeria's manual logbook and industrial training processes. It connects students, workplace supervisors, academic supervisors, ITF officers, and departmental administrators, digitizing everything from SCAF submission and daily activity logging to weekly supervisor sign-offs, assessments, and final ITF verification.",
+    year: "2026",
+    role: "Frontend Engineer",
+    isLive: true,
+    liveLink: "https://interlog-26.vercel.app/",
+    // isDesktop: true,
+    title:
+      "Interlog - Digitizing the entire SIWES lifecycle, from onboarding to final verification.",
+    githubRepo: "https://github.com/bellsNACOShack/BHW26.git",
+    alt: "Interlog screenshot",
+  },
+  {
+    image:
       "https://res.cloudinary.com/dlpty7kky/image/upload/f_auto,w_1000,h_1000,c_fit/v1753386840/netflix_pynkpl.png",
     placeholder:
       "https://res.cloudinary.com/dlpty7kky/image/upload/w_100,e_blur:500,q_1/v1753386840/netflix_pynkpl.png",

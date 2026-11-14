@@ -11,6 +11,22 @@ import style from "./projects.module.css";
 const projects: ProjectData[] = [
   {
     image:
+      "https://res.cloudinary.com/dlpty7kky/image/upload/v1794417313/interlog-dashboard_gz6w8q.png",
+    placeholder:
+      "https://res.cloudinary.com/dlpty7kky/image/upload/w_100,e_blur:500,q_1/v1794417313/interlog-dashboard_gz6w8q.png",
+    desc: "An end-to-end digital SIWES management platform that replaces Nigeria's manual logbook and industrial training processes. It connects students, workplace supervisors, academic supervisors, ITF officers, and departmental administrators, digitizing everything from SCAF submission and daily activity logging to weekly supervisor sign-offs, assessments, and final ITF verification.",
+    year: "2026",
+    role: "Frontend Engineer",
+    isLive: true,
+    liveLink: "https://interlog-26.vercel.app/",
+    // isDesktop: true,
+    title:
+      "Interlog - Digitizing the entire SIWES lifecycle, from onboarding to final verification.",
+    githubRepo: "https://github.com/bellsNACOShack/BHW26.git",
+    alt: "Interlog screenshot",
+  },
+  {
+    image:
       "https://res.cloudinary.com/dlpty7kky/image/upload/f_auto,w_1000,h_1000,c_fit/v1753386840/netflix_pynkpl.png",
     placeholder:
       "https://res.cloudinary.com/dlpty7kky/image/upload/w_100,e_blur:500,q_1/v1753386840/netflix_pynkpl.png",
@@ -69,22 +85,7 @@ const projects: ProjectData[] = [
     alt: "onwema web admin portal",
     liveLink: "https://onwemma-web-admin.vercel.app/",
   },
-  {
-    image:
-      "https://res.cloudinary.com/dlpty7kky/image/upload/f_auto,w_1000,h_1000,c_fit/v1779562772/dubby_eugjn6.png",
-    placeholder:
-      "https://res.cloudinary.com/dlpty7kky/image/upload/w_100,e_blur:500,q_1/v1779562772/dubby_eugjn6.png",
-    desc: "The goal was to create a welcoming and professional digital platform that reflects Dubby Educators’ mission of making quality education accessible, engaging, and student-focused. I designed a responsive landing page that highlights their homeschooling, private tutoring, and counseling services while maintaining a clean and trustworthy user experience. The interface emphasizes clarity, accessibility, and strong visual hierarchy to help parents and students easily explore educational solutions across devices. The result is a modern, conversion-focused platform that balances professionalism with an approachable learning experience",
-    year: "2025",
-    role: "Frontend Developer",
-    isLive: true,
-    isPrivate: true,
-    title:
-      "Dubby Educators. A Modern Learning Platform for Personalized Education",
-    githubRepo: "https://github.com/webdev-steve01",
-    alt: "Landing page for dubby",
-    liveLink: "https://dubbyeducators.vercel.app/",
-  },
+
   {
     image:
       "https://res.cloudinary.com/dlpty7kky/image/upload/f_auto,w_1000,h_1000,c_fit/v1779563053/Screenshot_2026-05-23_200224_pyfri7.png",
