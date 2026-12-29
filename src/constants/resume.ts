@@ -8,3 +8,4 @@ export const resume_download = "https://drive.google.com/uc?export=download&id=1
 // https://drive.google.com/file/d//view?usp=sharing
 // https://drive.google.com/file/d/1X7EFZuL_-C26BY55su57nTbop-fAdaWK/view?usp=sharing
 // https://drive.google.com/file/d//view?usp=sharing
+// https://drive.google.com/file/d/1EuMmxs1PKAh5TM3-pFLFPVy-U2lhQGoh/view?usp=sharing
